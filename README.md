@@ -221,6 +221,29 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 
 ---
 
+## 👨‍💻 Developer
+
+<p align="center">
+  <table align="center">
+    <tr>
+      <td align="center" style="padding: 20px 40px; border-radius: 12px;">
+        <img src="https://github.com/Saurav924-sks.png" width="90" height="90" style="border-radius: 50%; border: 3px solid #4A90E2;" alt="Saurav Shah Avatar"/><br/><br/>
+        <strong>🧑‍🎓 Saurav Shah</strong><br/>
+        <sub>🎫 Roll No: <code>24CS290</code></sub><br/>
+        <sub>🏛️ Department: <code>Computer Science & Engineering</code></sub>
+      </td>
+    </tr>
+  </table>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Student-CSE-4A90E2?style=flat-square&logo=graduation-cap&logoColor=white" alt="CSE"/>
+  <img src="https://img.shields.io/badge/Roll%20No-24CS290-2ECC71?style=flat-square" alt="Roll No"/>
+  <img src="https://img.shields.io/badge/Developer-Saurav%20Shah-9B59B6?style=flat-square&logo=github&logoColor=white" alt="Developer"/>
+</p>
+
+---
+
 <p align="center">
   Built with ❤️ using <a href="https://brightdata.com/">Bright Data</a> · <a href="https://www.crewai.com/">CrewAI</a> · <a href="https://nebius.com/">Nebius AI</a>
 </p>
